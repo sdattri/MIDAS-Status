@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:52:12.003Z",
+  "generated_at": "2026-12-16T18:27:19.842Z",
   "overall": "operational",
   "components": [
     {
@@ -7,17 +7,17 @@
       "name": "Public API",
       "description": "GET endpoints for rate, GHG, and Flex Alert data",
       "status": "operational",
-      "latency_ms": 272,
+      "latency_ms": 369,
       "version": "2.0.11",
-      "checked_at": "2026-12-16T07:52:12.003Z"
+      "checked_at": "2026-12-16T18:27:19.842Z"
     },
     {
       "id": "docs",
       "name": "Documentation",
       "description": "API reference and integration guides",
       "status": "operational",
-      "latency_ms": 212,
-      "checked_at": "2026-12-16T07:52:12.001Z"
+      "latency_ms": 325,
+      "checked_at": "2026-12-16T18:27:19.840Z"
     }
   ]
 }
